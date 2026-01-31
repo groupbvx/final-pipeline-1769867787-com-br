@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 50" fill="none">
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6"/>
+      <stop offset="100%" style="stop-color:#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon: Flowing tech symbol -->
+  <path d="M10 25 L20 15 L30 25 L20 35 Z" fill="url(#logoGradient)"/>
+  <path d="M25 20 L35 10 L45 20 L35 30 Z" fill="#10B981" opacity="0.8"/>
+  <path d="M15 30 L25 20 L35 30 L25 40 Z" fill="#3B82F6" opacity="0.6"/>
+  <!-- Text -->
+  <text x="55" y="33" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="700" fill="#1F2937">
+    TechFlow
+  </text>
+  <text x="145" y="33" font-family="Inter, system-ui, sans-serif" font-size="22" font-weight="400" fill="#3B82F6">
+    Hub
+  </text>
+</svg>
